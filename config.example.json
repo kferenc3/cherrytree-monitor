@@ -1,0 +1,10 @@
+{
+    "ctb_path": "/path/to/your/cherrytree.ctb",
+    "customers_node_name": "Customers",
+    "slack_webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+    "anthropic_api_key": "sk-ant-api03-your-api-key-here",
+    "claude_model": "claude-sonnet-4-20250514",
+    "lookback_days": 7,
+    "log_level": "INFO",
+    "state_file": "/path/to/.cherrytree-monitor-state.json"
+}
